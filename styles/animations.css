@@ -48,6 +48,7 @@
   animation: pulse 0.3s ease-in 0.1s;
 }
 
+
 .is-liked .sparks {
   animation: flash 0.3s ease-in 0.3s;
 }
